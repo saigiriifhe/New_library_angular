@@ -27,7 +27,7 @@ export class DigitalLibrary {
       color: '#2563eb',
 
       link:
-      'https://ifheiindia.knimbus.com/portal/v2/default/home'
+      'https://ifheindia.knimbus.com/'
     },
 
     {

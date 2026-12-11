@@ -1,4 +1,4 @@
-<div class="holiday-page">
+<!-- <div class="holiday-page">
 
                <app-back-button></app-back-button>
 
@@ -13,7 +13,7 @@
 
   </div>
 
-  <!-- HOLIDAY LIST -->
+  
 
   <div class="holiday-card">
 
@@ -57,7 +57,7 @@
 
   </div>
 
-  <!-- IMPORTANT NOTE -->
+ 
 
   <div class="note-card">
 
@@ -73,7 +73,7 @@
 
   </div>
 
-  <!-- WORKING SATURDAYS -->
+ 
 
   <div class="working-card">
 
@@ -110,6 +110,107 @@
 
       </table>
 
+    </div>
+
+  </div>
+
+</div> -->
+
+<div class="holiday-page">
+
+  <app-back-button></app-back-button>
+
+  <div class="page-header">
+    <h1>IFHE Holidays List - 2027</h1>
+    <p>N J Yasaswy Memorial Library</p>
+  </div>
+
+  <!-- OFFICIAL HOLIDAY LIST -->
+  <div class="holiday-card">
+
+    <h2>Official Holiday List - 2027</h2>
+
+    <div class="table-responsive">
+      <table class="holiday-table">
+
+        <thead>
+          <tr>
+            <th>S.No</th>
+            <th>Date</th>
+            <th>Day</th>
+            <th>Holiday</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          @for(item of holidays; track item.holiday; let i = $index) {
+            <tr>
+              <td>{{ i + 1 }}</td>
+              <td>{{ item.date }}</td>
+              <td>{{ item.day }}</td>
+              <td>{{ item.holiday }}</td>
+            </tr>
+          }
+        </tbody>
+
+      </table>
+    </div>
+
+  </div>
+
+  <!-- IMPORTANT NOTE -->
+  <div class="note-card">
+
+    <h2>Important Notes</h2>
+
+    <p>
+      10 March 2027 (Wednesday) will be observed as a sectional
+      holiday on the occasion of Ramzan.
+    </p>
+
+    <p>
+      If there is any change in the date of Ramzan based on
+      moon sighting, an announcement will be made through
+      electronic/print media.
+    </p>
+
+    <p>
+      All activity centres may substitute the above holidays
+      with other days for operational convenience, keeping
+      the total number of holidays unchanged.
+    </p>
+
+  </div>
+
+  <!-- WORKING SATURDAYS -->
+  <div class="working-card">
+
+    <h2>Working Saturdays</h2>
+
+    <div class="table-responsive">
+      <table class="holiday-table">
+
+        <thead>
+          <tr>
+            <th>S.No</th>
+            <th>Date</th>
+            <th>Day</th>
+            <th>Remarks</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          @for(day of workingDays; track day.date; let i = $index) {
+            <tr>
+              <td>{{ i + 1 }}</td>
+              <td>{{ day.date }}</td>
+              <td>{{ day.day }}</td>
+              <td>{{ day.remarks }}</td>
+            </tr>
+          }
+        </tbody>
+
+      </table>
     </div>
 
   </div>
